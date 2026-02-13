@@ -1,0 +1,50 @@
+[
+    {
+        "nome": "Arroz Espanhol",
+        "imagem": "Img/pratos/Arroz_espanhol.webp",
+        "descricao": "Delicioso Arroz estilo paella com socarrat, servido com polvo e camarão grelhados, acompanhado de aiöli e limão siciliano caramelizado.",
+        "preco": 119.00
+    },
+    {
+        "nome": "Bife Ancho",
+        "imagem": "Img/pratos/bifeAncho.webp",
+        "descricao": "Delicioso Bife Ancho Grelhado e servido com molho ferrugem e tomates confitados. Acompanha porção de batatas fritas pont-neuf ou purê gabarito ou legumes salteados.",
+        "preco": 106.00
+    },
+    {
+        "nome": "Linguine a Carbonara",
+        "imagem": "Img/pratos/Linguine.webp",
+        "descricao": "Deliciosa Massa italiana de grão duro, emulsão de gemas, queijo pecorino, pimenta do reino e banha de guanciale. Finalizado com lardòn de guanciale e pimenta do reino moída na hora.",
+        "preco": 92.00
+    },
+    {
+        "nome": "Assado de Tiras",
+        "imagem": "Img/pratos/assadoTiras.webp",
+        "descricao": "Delicioso Assado de Tiras Grelhado e servido com molho ferrugem e tomates confitados. Acompanha porção de batatas fritas pont-neuf ou purê gabarito",
+        "preco": 98.00
+    },
+    {
+        "nome": "Risoto de Camarão",
+        "imagem": "Img/pratos/camarao.webp",
+        "descricao": "Delicioso Arroz arbório cremoso com camarões grelhados e tomilho, finalizado com dressing de limão siciliano e urucum.",
+        "preco": 135.00
+    },
+    {
+        "nome": "Filé Mignon com Risoto de Alho Poró",
+        "imagem": "Img/pratos/mignonRisoto.webp",
+        "descricao": "Delicioso Medalhão de filé mignon ao molho ferrugem, risoto de alho poró e parmesão, finalizado com gremolata e amêndoas torradas.",
+        "preco": 122.00
+    },
+    {
+        "nome": "Bife Americano",
+        "imagem": "Img/pratos/americano.webp",
+        "descricao": "Bife americano é um corte nobre retirado da capa da costela, grelhado na chapa de ferro e servido com um risoto cremoso de abóbora cabotia e molho gremolata artesanal",
+        "preco": 96.00
+    },
+    {
+        "nome": "Carré de Cordeiro e Arroz Negro",
+        "imagem": "Img/pratos/cordeiro.webp",
+        "descricao": "Delicioso Carrê francês de cordeiro grelhado na manteiga de garrafa, servido com gremolata especial e arroz negro com hortelâ, castanhas de cajú e tâmaras egipcias.",
+        "preco": 151.00
+    }
+]

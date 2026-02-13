@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bandeco</title>
+
+  <!-- CSS do Bootstrap -->
+  <link rel="stylesheet" href="CSS/bootstrap.min.css">
+
+  <!-- Seu CSS -->
+  <link rel="stylesheet" href="CSS/style.css">
+
+  <!-- JS do Bootstrap (bundle = inclui Popper) -->
+  
+  <script src="JS/bootstrap.min.js"></script>
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" id="Inicial" href="#Inicial">Restaurante legal
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" id="Pratos" href="#Pratos">Pratos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" id="Bebida" href="#Bebida">Bebida</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" id="Contato" href="#Contato">Contato</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="" id="Conteudo">
+
+  </div>
+
+
+
+  <!-- Modal -->
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" tabindex="-1"
+  aria-labelledby="staticBackdropLabel" aria-hidden="true">
+
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <!-- Imagem -->
+      <div class="position-relative">
+        <img id="modalImagem" src="" class="w-100 rounded-top" style="max-height: 250px; object-fit: cover;">
+      </div>
+
+      <!-- Conteúdo -->
+      <div class="modal-body">
+
+        <h4 id="staticBackdropLabel" class="mb-2 fw-bold text-center"></h4>
+
+        <p id="descricaoModal" class="text-muted mb-3" style="text-align: justify;"></p>
+
+        <h3 id="modalPreco" class="text-success text-center fw-bold"></h3>
+
+      </div>
+
+      <!-- Rodapé -->
+      <div class="modal-footer justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Comprar</button>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+
+
+  <script src="JS/javascript.js"></script>
+</body>
+</html>
