@@ -1,0 +1,126 @@
+<div class="container text-center">
+    <div class="container border rounded p-4 bg-secondary bg-opacity-50">
+        <h1>Entre em Contato</h1>
+        
+        <form id="formContato" class="">
+
+            <div id="mensagem"></div>
+
+            <!--Mensagem-->
+
+            <!-- 1. Nome (text) -->
+            <div class="mb-3">
+                <label class="form-label" for="nome">Nome Completo</label>
+                <input type="text" class="form-control" id="nome" name="nome" required>
+            </div>
+
+            <!--HEheheha-->
+
+            <!-- 1. Nome (text) -->
+            <div class="mb-3">
+                <label class="form-label" for="nome">Nome Completo</label>
+                <input type="text" class="form-control" id="nome" name="nome" required>
+            </div>
+
+
+            <!-- 2. Email -->
+            <div class="mb-3">
+                <label class="form-label" for="mail">E-mail</label>
+                <input type="email" class="form-control" id="mail" name="mail" required>
+                
+            </div>
+
+
+            <!-- 3. Senha -->
+            <div class="mb-3">
+                <label class="form-label" for="senha">Senha</label>
+                <input type="password" class="form-control" id="senha" name="senha" required>
+                
+            </div>
+
+
+            <!-- 4. Telefone -->
+            <div class="mb-3">
+                <label class="form-label" for="telefone">Telefone</label>
+                <input type="tel" class="form-control" id="telefone" name="telefone" required>
+                
+            </div>
+
+
+            <!-- 5. Data de nascimento -->
+            <div class="mb-3">
+                <label class="form-label" for="data">Data de nascimento</label>
+                <input type="date" class="form-control" id="data" name="data" required>
+                
+            </div>
+
+
+            <!-- 6. CPF -->
+             <div class="mb-3">
+                <label class="form-label" for="cpf">CPF</label>
+                <input type="number" id="cpf" name="cpf" class="form-control" required>
+            </div>
+
+
+            <!-- 7. Select -->
+            <div class="mb-3">
+                <label class="form-label" for="assunto">Assunto</label>
+                <select class="form-select" id="assunto" name="assunto" required>
+                    <option value="">Selecione...</option>
+                    <option value="duvida">Dúvida</option>
+                    <option value="elogio">Elogio</option>
+                    <option value="suporte">Suporte</option>
+                </select>
+                
+            </div>
+
+
+            <!-- 8. Mensagem -->
+            <div class="mb-3">
+                <label class="form-label" for="msg">Mensagem</label>
+                <textarea class="form-control" id="msg" name="msg" required></textarea>
+                
+            </div>
+
+
+            <!-- 9. Checkbox -->
+            <div class="mb-3">
+                <label class="form-label" for="lactose">Preferências alimentar</label><br>
+                <input type="checkbox" id="lactose" name="preferencias[]" value="lactose">
+                <label for="lactose">Pratos sem lactose</label><br>
+
+                <input type="checkbox" id="gluten" name="preferencias[]" value="gluten">
+                <label for="gluten">Pratos sem gluten</label><br>
+
+                <input type="checkbox" id="vegano" name="preferencias[]" value="vegano">
+                <label for="vegano">Pratos vegano</label>
+
+                <input type="checkbox" id="outros" name="preferencias[]" value="outros">
+                <label for="outros">Outros</label>
+            </div>
+
+
+            <!-- 10. Radio -->
+            <div class="mb-3">
+                <label class="form-label" for="masc">Gênero</label><br>
+
+
+                <input type="radio" id="masc" name="genero" value="masculino" required>
+                <label for="masc">Masculino</label><br>
+
+
+                <input type="radio" id="fem" name="genero" value="feminino" required>
+                <label for="fem">Feminino</label><br>
+
+
+                <input type="radio" id="outro" name="genero" value="outro" required>
+                <label for="outro">Outro</label>
+            </div>
+
+
+            <button class="btn btn-primary w-50 mt-3" type="submit">Enviar</button>
+
+            
+        </form>
+    </div>
+</div>

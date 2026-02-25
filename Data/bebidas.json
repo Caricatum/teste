@@ -1,0 +1,50 @@
+[
+    {
+        "nome": "Aperol Spritz Drink",
+        "imagem": "Img/bebidas/AperolSpritz.webp",
+        "descricao": "Famoso drink italiano a base de Aperol, espumante brut e água com gás.",
+        "preco": 45.00
+    },
+    {
+        "nome": "Basil Smash Drink",
+        "imagem": "Img/bebidas/basil.webp",
+        "descricao": "Clássico da coquetelaria internacional aromático a base de Gin, suco de limão, xarope de açúcar e folhas de manjericão macerados.",
+        "preco": 40.00
+    },
+    {
+        "nome": "Boulevardier Drink",
+        "imagem": "Img/bebidas/boulevardier.webp",
+        "descricao": "Coquetel clássico marcante, composto por whiskey Borbon, Campari e Vermut Rosso.",
+        "preco": 40.00
+    },
+    {
+        "nome": "Hydra Drink",
+        "imagem": "Img/bebidas/hydra.webp",
+        "descricao": "Coquetel a base de Lilet Blanc, morangos, Saque, espumante brut e xarope de açúcar. Guarnição: Flores comestíveis.",
+        "preco": 48.00
+    },
+    {
+        "nome": "Moscow Mule Drink",
+        "imagem": "Img/bebidas/moscow.webp",
+        "descricao": "Adaptação brasileira com espuma leve e cremosa de gengibre, vodka e limão,servida na caneca de cobre.",
+        "preco": 40.00
+    },
+    {
+        "nome": "Queen's Park Swizzle Drink",
+        "imagem": "Img/bebidas/queens.webp",
+        "descricao": "Drink extremamente refrescante a base de rum prata, limão taiti, xarope de açúcar, folhas de hortelã e Angostura.",
+        "preco": 38.00
+    },
+    {
+        "nome": "Rabo de Galo Drink",
+        "imagem": "Img/bebidas/rabo.webp",
+        "descricao": "Clássico brasileiro que entrou para a lista da International Bartender Association, a base de Cachaça,Vermute Rosso e Cynar.",
+        "preco": 38.00
+    },
+    {
+        "nome": "Caipirinha Drink",
+        "imagem": "Img/bebidas/caipirinha.webp",
+        "descricao": "Um patrimônio nacional a base de cachaça limão taiti e xarope de açúcar",
+        "preco": 30.00
+    }
+]
